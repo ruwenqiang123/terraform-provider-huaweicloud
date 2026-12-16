@@ -1,5 +1,5 @@
 ---
-subcategory: "IAM"
+subcategory: "Identity and Access Management (IAM)"
 layout: "huaweicloud"
 page_title: "HuaweiCloud: huaweicloud_identityv5_saml_provider"
 description: |-
@@ -34,7 +34,7 @@ The following arguments are supported:
   The name contains 1 to 64 characters and can only contain letters, digits, underscores (_) and hyphens (-).
   Changing this parameter will create a new resource.
 
-* `saml_metadata_document` - (Required, String) Specifies the SAML metadata document obtained from the identity provider.
+* `saml_metadata_document` - (Required, String) Specifies the SAML metadata document from the identity provider.
   The document is an XML string that contains the issuer name, the validity period and the signing certificate
   used to verify SAML assertions. The length ranges from 1,000 to 512,000 characters.
 
@@ -42,15 +42,15 @@ The following arguments are supported:
   The description contains a maximum of 255 characters and cannot contain the following characters:
   @, #, %, &, <, >, ", $, ^ and *.
 
-* `assertion_encryption_mode` - (Optional, String) Specifies the assertion encryption mode of the SAML identity provider.
+* `assertion_encryption_mode` - (Optional, String) Specifies the assertion encryption mode of the SAML provider.
   The valid values are **Allowed** (accepts encrypted or unencrypted SAML assertions) and
   **Required** (only accepts encrypted SAML assertions).
 
-* `add_private_key` - (Optional, String, Sensitive) Specifies the PEM format RSA private key used to decrypt SAML assertions.
+* `add_private_key` - (Optional, String, Sensitive) Specifies the PEM format RSA private key to decrypt SAML assertions.
   The length ranges from 1 to 16,384 characters. This parameter is only used for write operations and is not stored
   in the state file.
 
-* `remove_private_key` - (Optional, String) Specifies the ID of the private key to be removed from the SAML identity provider.
+* `remove_private_key` - (Optional, String) Specifies the ID of the private key to be removed from the SAML provider.
   The value contains 22 to 64 characters and can only contain uppercase letters and digits. This parameter is only used
   for write operations and is not stored in the state file.
 
